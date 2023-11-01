@@ -132,10 +132,6 @@ dva = React-Router + Redux + Redux-saga
 * git reset HEAD^  #执行完commit后，撤销commit，撤销git add
 * git checkout --track origin/dev 或 git checkout -b <branch> origin/<branch>  #创建本地branch分支并跟踪远程branch分支
 
-* yarn config get registry
-* yarn config set registry http://10.6.110.103:34873
-* npm set registry http://10.6.110.103:34873
-
 ## 约定式提交规范：
 * feat 表示新增了一个功能
 * fix 表示修复了一个 bug
