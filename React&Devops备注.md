@@ -41,10 +41,6 @@
 * project folder > npm install --save react-router / yarn add react-router
 
 
-搭建react环境的可以参考如下步骤安装：
-* http://monkey.united-imaging.com/cheng.hu/DED/blob/master/docs/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83.md
-
-
 ## react16常用生命周期：
 * 挂载
 1. constructor
@@ -151,20 +147,3 @@ dva = React-Router + Redux + Redux-saga
 * build 表示修改了编译配置文件
 * chore 构建过程或辅助工具的变动
 * revert 回滚操作
-* sync 同步分支时的PR
-
-
-### sonarqube服务配置
-
-sonar-scanner.bat -D"sonar.projectKey=solar-equipment-front" -D"sonar.sources=./src" -D"sonar.javascript.lcov.reportPaths=coverage/lcov.info" -D"sonar.host.url=http://10.6.110.99:9000" -D"sonar.login=c3995230114476b13c90043c4de041330b3eacea"
-
-### 审核
-- [ ]代码与PR描述一致
-- [ ]符合代码规范
-- [ ]编写UT代码
-- [ ]添加必要注释
-
-
-D:\nginx>nginx -s reload
-
-
